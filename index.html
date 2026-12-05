@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naija Table — Local Nigerian Cuisine</title>
+  <meta name="description" content="Authentic Nigerian dishes sourced from trusted local farms and makers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Naija Table home">
+        <span class="brand-mark">NT</span>
+        <span>Naija Table</span>
+      </a>
+      <div class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#sources">Our sources</a>
+        <a href="#booking">Book a table</a>
+      </div>
+      <button class="cart-button" id="cartButton" type="button" aria-label="Open order basket">
+        <span>Basket</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="A table filled with colorful Nigerian dishes"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="eyebrow">Lagos · Fresh daily · 12–10pm</p>
+        <h1>Food with a<br><em>true Nigerian</em> story.</h1>
+        <p class="hero-copy">Local harvests, trusted growers, and recipes that taste like home.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Explore menu</a>
+          <a class="button button-ghost" href="#booking">Reserve a table</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Restaurant highlights">
+      <div class="ticker-track">
+        <span>Local ingredients</span><i></i>
+        <span>Prepared fresh</span><i></i>
+        <span>Ethically sourced</span><i></i>
+        <span>Nationwide delivery</span><i></i>
+        <span>Local ingredients</span><i></i>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">From our kitchen</p>
+            <h2>Today's favourites</h2>
+          </div>
+          <div class="filters" aria-label="Filter menu">
+            <button class="filter active" data-filter="all" type="button">All</button>
+            <button class="filter" data-filter="soup" type="button">Soups</button>
+            <button class="filter" data-filter="rice" type="button">Rice</button>
+            <button class="filter" data-filter="grill" type="button">Grill</button>
+          </div>
+        </div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <section class="sources-section" id="sources">
+      <div class="container sources-layout">
+        <div class="sources-heading">
+          <p class="eyebrow dark">Trace every bite</p>
+          <h2>Know where it came from.</h2>
+        </div>
+        <article class="source-card source-main">
+          <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=85" alt="Healthy grass-fed cattle on a Nigerian farm">
+          <div class="source-info">
+            <span class="source-tag">Beef · Cattle</span>
+            <h3>Healthy cows, raised right</h3>
+            <p><strong>Oyo State Cattle Cooperative</strong> · 32 km from the kitchen</p>
+            <div class="source-meta"><span>Grass-fed</span><span>Vet checked</span><span>Slaughtered same week</span></div>
+          </div>
+        </article>
+        <article class="source-card">
+          <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=700&q=85" alt="Fresh tomatoes from local farmers">
+          <div class="source-info compact">
+            <span class="source-tag">Produce · Daily</span>
+            <h3>Local market harvest</h3>
+            <p><strong>Kuto Market, Abeokuta</strong> · delivered before 7am</p>
+          </div>
+        </article>
+        <article class="source-card">
+          <img src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?auto=format&fit=crop&w=700&q=85" alt="Fresh fish from the Atlantic coast">
+          <div class="source-info compact">
+            <span class="source-tag">Seafood · Coastal</span>
+            <h3>Atlantic catch</h3>
+            <p><strong>Makoko Fishing Cooperative</strong> · catch of the morning</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="container booking-layout">
+        <div class="booking-copy">
+          <p class="eyebrow">Come dine with us</p>
+          <h2>A table is waiting.</h2>
+          <p>Join us for lunch, dinner, or a slow weekend meal. Walk-ins are welcome, but reservations keep the jollof coming.</p>
+          <div class="booking-details">
+            <div><span>Address</span><strong>14 Admiralty Way, Lekki</strong></div>
+            <div><span>Hours</span><strong>Tue–Sun · 12pm–10pm</strong></div>
+          </div>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <h3>Reserve online</h3>
+          <div class="form-row">
+            <label>Guests
+              <select name="guests" required>
+                <option value="2">2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+              </select>
+            </label>
+            <label>Date
+              <input type="date" name="date" id="bookingDate" required>
+            </label>
+          </div>
+          <label>Time
+            <select name="time" required>
+              <option>12:30 PM</option><option>1:30 PM</option><option>5:30 PM</option>
+              <option>7:00 PM</option><option>8:30 PM</option>
+            </select>
+          </label>
+          <label>Your name
+            <input type="text" name="name" placeholder="Enter your name" required>
+          </label>
+          <label>Phone or email
+            <input type="text" name="contact" placeholder="How should we reach you?" required>
+          </label>
+          <button class="button button-primary full" type="submit">Find a table</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><span class="brand-mark">NT</span><span>Naija Table</span></a>
+      <p>Food from our land, served at your table.</p>
+      <p>© 2026 Naija Table</p>
+    </div>
+  </footer>
+
+  <aside class="basket-drawer" id="basketDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div><p class="eyebrow dark">Your order</p><h2>Basket</h2></div>
+      <button class="icon-button" id="closeBasket" type="button" aria-label="Close basket">×</button>
+    </div>
+    <div class="basket-items" id="basketItems"></div>
+    <div class="basket-footer">
+      <div class="total-row"><span>Subtotal</span><strong id="basketTotal">₦0</strong></div>
+      <fieldset class="payment-options">
+        <legend>Payment plan</legend>
+        <label><input type="radio" name="payment" value="100" checked><span><strong>Pay in full</strong><small>No extra charge</small></span></label>
+        <label><input type="radio" name="payment" value="50"><span><strong>Pay 50% now</strong><small>Balance on delivery</small></span></label>
+        <label><input type="radio" name="payment" value="30"><span><strong>Pay 30% deposit</strong><small>Balance on delivery</small></span></label>
+      </fieldset>
+      <button class="button button-primary full" id="checkoutButton" type="button">Checkout now</button>
+    </div>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
